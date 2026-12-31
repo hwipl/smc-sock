@@ -1,4 +1,4 @@
-github.com/hwipl/smc-go v0.0.0-20240924114116-ca917b025fe2 h1:LYYraMeSoqQhcDFlbUY5NTg8k6AnCX6Cx2Vz1nZRgUs=
-github.com/hwipl/smc-go v0.0.0-20240924114116-ca917b025fe2/go.mod h1:wx049mhU6fOFR47j5N+DHZMZ/rEJMM3FO2IoC5fwEOU=
-golang.org/x/sys v0.25.0 h1:r+8e+loiHxRqhXVl6ML1nO3l1+oFoWbnlu2Ehimmi34=
-golang.org/x/sys v0.25.0/go.mod h1:/VUhepiaJMQUp4+oa/7Zr1D23ma6VTLIYjOOTFZPUcA=
+github.com/hwipl/smc-go v0.0.0-20261230150946-20fc5da1f1d3 h1:Zj4uLXY4MboPvtSsfgrZ4+9ZVIiOlLXKA8P/ErQr5IA=
+github.com/hwipl/smc-go v0.0.0-20261230150946-20fc5da1f1d3/go.mod h1:8RQNQz6r/oLSOy6S2F+EAekRXnO/084b4xEEVpuxakY=
+golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
+golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=

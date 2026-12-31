@@ -20,7 +20,7 @@ func RunClient(address string) string {
 
 	// sent text, read reply an
 	text := *text + "\n"
-	fmt.Fprintf(conn, text)
+	fmt.Fprint(conn, text)
 	fmt.Printf("Sent %d bytes to server: %s", len(text), text)
 	reply, err := bufio.NewReader(conn).ReadString('\n')
 	if err != nil {
