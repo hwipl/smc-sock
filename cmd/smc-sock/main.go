@@ -1,3 +1,6 @@
+/*
+smc-sock is the SMC socket tool.
+*/
 package main
 
 import (
