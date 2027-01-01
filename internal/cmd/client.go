@@ -15,13 +15,16 @@ func RunClient(address string) string {
 	if err != nil {
 		log.Fatal(err)
 	}
-	defer conn.Close()
+	defer func() { _ = conn.Close() }()
 	fmt.Printf("Connected to server\n")
 
 	// sent text, read reply an
 	text := *text + "\n"
-	fmt.Fprint(conn, text)
-	fmt.Printf("Sent %d bytes to server: %s", len(text), text)
+	n, err := fmt.Fprint(conn, text)
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Printf("Sent %d bytes to server: %s", n, text[:n])
 	reply, err := bufio.NewReader(conn).ReadString('\n')
 	if err != nil {
 		log.Fatal(err)
