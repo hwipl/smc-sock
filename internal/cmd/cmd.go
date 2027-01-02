@@ -1,3 +1,4 @@
+// Package cmd contains the SMC socket tool code.
 package cmd
 
 import "flag"
