@@ -21,7 +21,7 @@ func prepareServer(address string) net.Listener {
 
 // runServerLoop runs the endless server loop
 func runServerLoop(l net.Listener) {
-	defer l.Close()
+	defer func() { _ = l.Close() }()
 	// accept new connections from listener and handle them
 	for {
 		// accept new connection
@@ -38,7 +38,7 @@ func runServerLoop(l net.Listener) {
 				log.Fatal(err)
 			}
 			fmt.Printf("Echoed %d bytes to client\n", written)
-			c.Close()
+			_ = c.Close()
 		}(conn)
 	}
 }
